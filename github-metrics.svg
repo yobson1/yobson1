@@ -40,11 +40,11 @@
                                     <rect class="day" x="75" y="0" width="11" height="11" fill="#161b22" rx="2" ry="2"/>
                                     <rect class="day" x="90" y="0" width="11" height="11" fill="#161b22" rx="2" ry="2"/>
                                     <rect class="day" x="105" y="0" width="11" height="11" fill="#161b22" rx="2" ry="2"/>
-                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#161b22" rx="2" ry="2"/>
-                                    <rect class="day" x="135" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
-                                    <rect class="day" x="150" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
+                                    <rect class="day" x="135" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="150" y="0" width="11" height="11" fill="#161b22" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#161b22" rx="2" ry="2"/>
-                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#161b22" rx="2" ry="2"/>
+                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
                                     <rect class="day" x="195" y="0" width="11" height="11" fill="#161b22" rx="2" ry="2"/>
                                 </g>
                             </svg>
@@ -71,7 +71,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            1429 Commits
+                            1441 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -257,7 +257,7 @@
                                     </defs>
                                     <svg xmlns="http://www.w3.org/2000/svg" class="gauge info">
                                         <circle class="gauge-base" r="25" cx="28" cy="28"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="93.33949349760438 155"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="93.4243668720055 155"/>
                                     </svg>
                                     <svg xmlns="http://www.w3.org/2000/svg" mask="url(#mask)">
                                         <g xmlns="http://www.w3.org/2000/svg" transform="translate(5 4)" fill="none" fill-rule="evenodd">
@@ -545,7 +545,7 @@
                                 <div class="title">
                                     <span class="prefix"></span>
                                     Maintainer
-                                    <span class="gh">ranked 885k out of 373m repositories</span>
+                                    <span class="gh">ranked 884k out of 374m repositories</span>
                                 </div>
                                 <div class="text">Maintaining a repository with 48 stars</div>
                             </div>
@@ -591,7 +591,7 @@
                                 <div class="title">
                                     <span class="prefix"></span>
                                     Inspirer
-                                    <span class="gh">ranked 2.40m out of 373m repositories</span>
+                                    <span class="gh">ranked 2.40m out of 374m repositories</span>
                                 </div>
                                 <div class="text">Maintaining or created a repository which has been forked 5 times</div>
                             </div>
@@ -830,14 +830,14 @@
                         <rect x="0" y="0" width="920" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="491.96726993186786" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="491.96726993186786" y="0" width="202.96663718171715" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="694.9339071135851" y="0" width="195.90748660145817" height="8" fill="#000080"/>
-                    <rect mask="url(#languages-bar)" x="890.8413937150432" y="0" width="10.339497975491202" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="901.1808916905345" y="0" width="6.418641130368907" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="907.5995328209034" y="0" width="5.513909352111645" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="913.1134421730151" y="0" width="3.614399273647906" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="916.727841446663" y="0" width="3.2721585533372086" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="491.9861440379126" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="491.9861440379126" y="0" width="202.957687366517" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="694.9438314044296" y="0" width="195.89884805954924" height="8" fill="#000080"/>
+                    <rect mask="url(#languages-bar)" x="890.8426794639788" y="0" width="10.339042055260038" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="901.1817215192389" y="0" width="6.418358100346088" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="907.600079619585" y="0" width="5.513666216242534" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="913.1137458358274" y="0" width="3.614239896688186" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="916.7279857325157" y="0" width="3.272014267484299" height="8" fill="#3572A5"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -849,7 +849,7 @@
                                 C++
                             </div>
                             <small>
-                                <div>53.47%</div>
+                                <div>53.48%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -940,7 +940,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 23 Dec 2026, 15:24:22 (timezone Europe/London) with gh-metrics/metrics@3.35.0-beta</span>
+                <span>Last updated 24 Dec 2026, 15:18:10 (timezone Europe/London) with gh-metrics/metrics@3.35.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
